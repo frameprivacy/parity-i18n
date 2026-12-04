@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Type-safe i18n where TypeScript forces every translation to match the source's exact shape, plus correct French typography. Zero dependencies.",
   "license": "MIT",
-  "author": "Frame <frameprivacy@proton.me>",
+  "author": "Frame Labs Inc. <frameprivacy@proton.me>",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/frameprivacy/parity-i18n.git"
