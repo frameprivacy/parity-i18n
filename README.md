@@ -137,4 +137,4 @@ npm run lint && npm run typecheck && npm test   # includes compile-time type tes
 
 ## License
 
-[MIT](LICENSE) © 2026 Frame
+[MIT](LICENSE) © 2026 Frame Labs Inc.
